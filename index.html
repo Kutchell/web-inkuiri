@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelompok 7</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <h2>Kelompok 7</h2>
+
+        <nav>
+            <button class="nav-link active" data-page="dashboard">▦ Dashboard</button>
+            <button class="nav-link" data-page="data-sampah">▤ Data Sampah</button>
+            <button class="nav-link" data-page="materi">▣ Materi</button>
+            <button class="nav-link" data-page="anggota">♟ Anggota Kelompok</button>
+            <button class="nav-link" data-page="calls">● Calls</button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="purple-button" onclick="showPage('profil')">
+                + Profil Pembuat
+            </button>
+        </div>
+    </aside>
+
+    <!-- KONTEN UTAMA -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <button id="toggleSidebar" class="menu-button">☰</button>
+            <input type="text" placeholder="Search..." class="search">
+        </header>
+
+        <!-- DASHBOARD -->
+        <section class="page active" id="dashboard">
+            <h2>Dashboard</h2>
+            <p class="subtitle">Selamat datang di website Kelompok 7!</p>
+
+            <div class="welcome-card">
+                <h2>Kelompok 7</h2>
+                <p>
+                    Website ini berisi kumpulan materi, dokumentasi,
+                    dan data hasil kegiatan kelompok kami.
+                </p>
+                <button class="purple-button" onclick="showPage('materi')">
+                    Lihat Materi
+                </button>
+            </div>
+
+            <h3>Ringkasan Kegiatan</h3>
+
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <h2>4</h2>
+                    <p>Materi Pembelajaran</p>
+                </div>
+
+                <div class="summary-card">
+                    <h2>7</h2>
+                    <p>Anggota Kelompok</p>
+                </div>
+
+                <div class="summary-card">
+                    <h2>Data</h2>
+                    <p>Pengelolaan Sampah</p>
+                </div>
+            </div>
+
+            <div class="data-preview">
+                <div>
+                    <h3>Data Sampah</h3>
+                    <p>Lihat informasi dan tabel pemberian data sampah.</p>
+                    <button class="purple-button" onclick="showPage('data-sampah')">
+                        Lihat Data Sampah
+                    </button>
+                </div>
+                <img src="assets/sampah.jpg" alt="Tempat sampah">
+            </div>
+        </section>
+
+        <!-- MATERI -->
+        <section class="page" id="materi">
+            <h2>Materi Pembelajaran</h2>
+            <p class="subtitle">Kumpulan materi dari setiap mata pelajaran.</p>
+
+            <div class="subject-grid">
+
+                <div class="subject-card">
+                    <h3>PIPAS (BIODIESEL)</h3>
+                    <img src="assets/biodiesel.jpg" alt="Biodiesel">
+                    <button class="purple-button" onclick="showPage('pipas')">
+                        Lihat Artikel
+                    </button>
+                </div>
+
+                <div class="subject-card">
+                    <h3>SEJARAH (Kjokkenmoddinger)</h3>
+                    <img src="assets/sejarah.jpg" alt="Kjokkenmoddinger">
+                    <button class="purple-button" onclick="showPage('sejarah')">
+                        Lihat Artikel
+                    </button>
+                </div>
+
+                <div class="subject-card">
+                    <h3>MATEMATIKA (Excel)</h3>
+                    <img src="assets/matematika.jpg" alt="Matematika">
+                    <button class="purple-button" onclick="showPage('matematika')">
+                        Lihat Artikel
+                    </button>
+                </div>
+
+                <div class="subject-card">
+                    <h3>PP (Hukum & Regulasi)</h3>
+                    <img src="assets/pp.jpg" alt="Hukum dan Regulasi">
+                    <button class="purple-button" onclick="showPage('pp')">
+                        Lihat Artikel
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DATA SAMPAH -->
+        <section class="page" id="data-sampah">
+            <h2>Data Sampah</h2>
+
+            <div class="data-layout">
+                <div class="content-card chart-card">
+                    <h3>Grafik Data Sampah</h3>
+                    <div class="simple-chart">
+                        <div class="bar" style="height: 45%"></div>
+                        <div class="bar" style="height: 75%"></div>
+                        <div class="bar" style="height: 95%"></div>
+                        <div class="bar" style="height: 55%"></div>
+                        <div class="bar" style="height: 35%"></div>
+                    </div>
+                    <p class="subtitle">Ilustrasi jumlah data sampah.</p>
+                </div>
+
+                <div class="content-card">
+                    <h3>Sampah</h3>
+                    <img class="waste-image" src="assets/sampah.jpg" alt="Sampah">
+                    <p>
+                        Sampah merupakan salah satu permasalahan lingkungan
+                        yang terus meningkat seiring bertambahnya jumlah
+                        penduduk dan aktivitas manusia.
+                    </p>
+                </div>
+            </div>
+
+            <div class="table-heading">
+                <h3>Pemberian Data Sampah</h3>
+                <button class="purple-button">Beri Data Sampah</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rombel</th>
+                            <th>Doctor</th>
+                            <th>Gender</th>
+                            <th>Data Sampah</th>
+                            <th>Action</th>
+                            <th>MB</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>PPLG X-1</td>
+                            <td>Michell</td>
+                            <td>Male</td>
+                            <td>+ 7 KG Organik</td>
+                            <td>-</td>
+                            <td>Sesuai</td>
+                        </tr>
+                        <tr>
+                            <td>PPLG X-1</td>
+                            <td>Michell</td>
+                            <td>Male</td>
+                            <td>+ 10 KG Anorganik</td>
+                            <td>-</td>
+                            <td>Sesuai</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="table-title">Rekap Data Sampah</h3>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Minggu Ke</th>
+                            <th>Jumlah Sampah</th>
+                            <th>Rata-rata</th>
+                            <th>Data Sampah</th>
+                            <th>Kesesuaian Tong Sampah</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>3</td>
+                            <td>49 KG</td>
+                            <td>4,9 KG</td>
+                            <td>+ 7 KG Organik</td>
+                            <td class="good">SESUAI</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>39 KG</td>
+                            <td>7,8 KG</td>
+                            <td>+ 10 KG Anorganik</td>
+                            <td class="good">SESUAI</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>24 KG</td>
+                            <td>6 KG</td>
+                            <td>Jonathan Doe</td>
+                            <td class="good">SESUAI</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>32,5 KG</td>
+                            <td>5,4 KG</td>
+                            <td>Michell Lyps</td>
+                            <td class="bad">TIDAK SESUAI</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ARTIKEL PIPAS -->
+        <section class="page" id="pipas">
+            <h2>PIPAS - Biodiesel</h2>
+            <div class="article-card">
+                <img src="assets/biodiesel.jpg" alt="Biodiesel">
+                <div>
+                    <h3>Biodiesel dari Minyak Jelantah</h3>
+                    <p>
+                        Biodiesel adalah bahan bakar alternatif yang berasal
+                        dari minyak nabati maupun lemak hewani. Biodiesel
+                        dapat dibuat melalui proses pengolahan minyak jelantah
+                        sehingga menghasilkan bahan bakar yang dapat digunakan
+                        sebagai alternatif pengganti solar.
+                    </p>
+                    <button class="purple-button" onclick="showPage('materi')">
+                        Kembali ke Materi
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTIKEL SEJARAH -->
+        <section class="page" id="sejarah">
+            <h2>Sejarah - Kjokkenmoddinger</h2>
+            <div class="article-card">
+                <img src="assets/sejarah.jpg" alt="Kjokkenmoddinger">
+                <div>
+                    <h3>Kjokkenmoddinger</h3>
+                    <p>
+                        Kjokkenmoddinger adalah tumpukan sampah dapur berupa
+                        kulit kerang dan siput yang ditemukan di sepanjang
+                        pantai. Peninggalan ini berasal dari zaman Mesolitikum
+                        dan menjadi bukti kehidupan manusia pada masa tersebut.
+                    </p>
+                    <button class="purple-button" onclick="showPage('materi')">
+                        Kembali ke Materi
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTIKEL MATEMATIKA -->
+        <section class="page" id="matematika">
+            <h2>Matematika - Microsoft Excel</h2>
+            <div class="article-card">
+                <img src="assets/matematika.jpg" alt="Microsoft Excel">
+                <div>
+                    <h3>Pengolahan Data Menggunakan Excel</h3>
+                    <p>
+                        Pengolahan data sampah melalui Microsoft Excel adalah
+                        proses mengumpulkan, mencatat, mengelompokkan, dan
+                        menganalisis data sampah. Excel dapat membantu
+                        mempermudah perhitungan jumlah sampah dan rata-rata
+                        sampah yang dihasilkan.
+                    </p>
+                    <button class="purple-button" onclick="showPage('materi')">
+                        Kembali ke Materi
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTIKEL PP -->
+        <section class="page" id="pp">
+            <h2>PP - Hukum & Regulasi</h2>
+            <div class="article-card">
+                <img src="assets/pp.jpg" alt="Hukum dan Regulasi">
+                <div>
+                    <h3>Hukum dan Regulasi tentang Sampah</h3>
+                    <p>
+                        Regulasi Indonesia tentang sampah adalah peraturan
+                        yang mengatur pengelolaan sampah agar lingkungan tetap
+                        bersih dan sehat. Salah satu dasar hukumnya adalah
+                        Undang-Undang Nomor 18 Tahun 2008 tentang Pengelolaan
+                        Sampah.
+                    </p>
+                    <button class="purple-button" onclick="showPage('materi')">
+                        Kembali ke Materi
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANGGOTA KELOMPOK -->
+        <section class="page" id="anggota">
+            <h2>Anggota Kelompok</h2>
+            <p class="subtitle">Daftar anggota Kelompok 7.</p>
+
+            <div class="member-grid">
+                <div class="member-card">
+                    <img src="assets/profil.jpg" alt="Foto anggota">
+                    <h3>Michell</h3>
+                    <p>Anggota Kelompok</p>
+                </div>
+
+                <div class="member-card">
+                    <h3>Nama Anggota 2</h3>
+                    <p>Anggota Kelompok</p>
+                </div>
+
+                <div class="member-card">
+                    <h3>Nama Anggota 3</h3>
+                    <p>Anggota Kelompok</p>
+                </div>
+
+                <div class="member-card">
+                    <h3>Nama Anggota 4</h3>
+                    <p>Anggota Kelompok</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALLS -->
+        <section class="page" id="calls">
+            <h2>Calls</h2>
+            <div class="content-card">
+                <h3>Kontak Kelompok 7</h3>
+                <p>
+                    Halaman ini dapat digunakan untuk menampilkan informasi
+                    kontak atau media komunikasi kelompok.
+                </p>
+            </div>
+        </section>
+
+        <!-- PROFIL PEMBUAT -->
+        <section class="page" id="profil">
+            <h2>Profil Pembuat</h2>
+            <div class="profile-card">
+                <img src="assets/profil.jpg" alt="Foto pembuat">
+                <div>
+                    <h3>Michell</h3>
+                    <p>Pengembang Website Kelompok 7</p>
+                    <p>
+                        Website ini dibuat sebagai bagian dari dokumentasi
+                        dan hasil kegiatan pembelajaran kelompok.
+                    </p>
+                    <button class="purple-button" onclick="showPage('dashboard')">
+                        Kembali ke Dashboard
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script/script.js"></script>
+</body>
+</html>
