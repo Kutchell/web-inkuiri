@@ -22,9 +22,7 @@
         </nav>
 
         <div class="sidebar-bottom">
-            <button class="purple-button" onclick="showPage('profil')">
-                + Profil Pembuat
-            </button>
+            <a href="https://docs.google.com/spreadsheets/d/1f4AnWEYvCyNDlRDMGej284oQ2jtveHKoX96a1pN32PI/edit?usp=sharing" class="purple-button">Data Sampah</a>
         </div>
     </aside>
 
@@ -61,8 +59,8 @@
                 </div>
 
                 <div class="summary-card">
-                    <h2>7</h2>
-                    <p>Anggota Kelompok</p>
+                    <h2>Materi</h2>
+                    <p>Artikel Mengenai Sampah</p>
                 </div>
 
                 <div class="summary-card">
@@ -79,7 +77,6 @@
                         Lihat Data Sampah
                     </button>
                 </div>
-                <img src="assets/sampah.jpg" alt="Tempat sampah">
             </div>
         </section>
 
@@ -92,7 +89,7 @@
 
                 <div class="subject-card">
                     <h3>PIPAS (BIODIESEL)</h3>
-                    <img src="assets/biodiesel.jpg" alt="Biodiesel">
+                    <img src="assets/matapelajaran/biodiesel.jpg" alt="Biodiesel">
                     <button class="purple-button" onclick="showPage('pipas')">
                         Lihat Artikel
                     </button>
@@ -100,7 +97,7 @@
 
                 <div class="subject-card">
                     <h3>SEJARAH (Kjokkenmoddinger)</h3>
-                    <img src="assets/sejarah.jpg" alt="Kjokkenmoddinger">
+                    <img src="assets/matapelajaran/kjokkenmodinger.jpg" alt="Kjokkenmoddinger">
                     <button class="purple-button" onclick="showPage('sejarah')">
                         Lihat Artikel
                     </button>
@@ -108,7 +105,7 @@
 
                 <div class="subject-card">
                     <h3>MATEMATIKA (Excel)</h3>
-                    <img src="assets/matematika.jpg" alt="Matematika">
+                    <img src="assets/matapelajaran/excel.jpg" alt="Matematika">
                     <button class="purple-button" onclick="showPage('matematika')">
                         Lihat Artikel
                     </button>
@@ -116,7 +113,7 @@
 
                 <div class="subject-card">
                     <h3>PP (Hukum & Regulasi)</h3>
-                    <img src="assets/pp.jpg" alt="Hukum dan Regulasi">
+                    <img src="assets/matapelajaran/regulasi.jpg" alt="Hukum dan Regulasi">
                     <button class="purple-button" onclick="showPage('pp')">
                         Lihat Artikel
                     </button>
@@ -144,7 +141,7 @@
 
                 <div class="content-card">
                     <h3>Sampah</h3>
-                    <img class="waste-image" src="assets/sampah.jpg" alt="Sampah">
+                    <img class="waste-image" src="assets/matapelajaran/sampah.jpg" alt="Sampah">
                     <p>
                         Sampah merupakan salah satu permasalahan lingkungan
                         yang terus meningkat seiring bertambahnya jumlah
@@ -163,11 +160,11 @@
                     <thead>
                         <tr>
                             <th>Rombel</th>
-                            <th>Doctor</th>
+                            <th>Nama</th>
                             <th>Gender</th>
                             <th>Data Sampah</th>
-                            <th>Action</th>
-                            <th>MB</th>
+                            <th>Minggu</th>
+                            <th>Jenis</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -176,16 +173,16 @@
                             <td>Michell</td>
                             <td>Male</td>
                             <td>+ 7 KG Organik</td>
-                            <td>-</td>
-                            <td>Sesuai</td>
+                            <td>3</td>
+                            <td>Organik</td>
                         </tr>
                         <tr>
                             <td>PPLG X-1</td>
                             <td>Michell</td>
                             <td>Male</td>
                             <td>+ 10 KG Anorganik</td>
-                            <td>-</td>
-                            <td>Sesuai</td>
+                            <td>4</td>
+                            <td>Anorganik</td>
                         </tr>
                     </tbody>
                 </table>
@@ -223,14 +220,14 @@
                             <td>5</td>
                             <td>24 KG</td>
                             <td>6 KG</td>
-                            <td>Jonathan Doe</td>
+                            <td>-</td>
                             <td class="good">SESUAI</td>
                         </tr>
                         <tr>
                             <td>6</td>
                             <td>32,5 KG</td>
                             <td>5,4 KG</td>
-                            <td>Michell Lyps</td>
+                            <td>-</td>
                             <td class="bad">TIDAK SESUAI</td>
                         </tr>
                     </tbody>
@@ -242,7 +239,7 @@
         <section class="page" id="pipas">
             <h2>PIPAS - Biodiesel</h2>
             <div class="article-card">
-                <img src="assets/biodiesel.jpg" alt="Biodiesel">
+                <img src="assets/matapelajaran/biodiesel.jpg" alt="Biodiesel">
                 <div>
                     <h3>Biodiesel dari Minyak Jelantah</h3>
                     <p>
@@ -263,7 +260,7 @@
         <section class="page" id="sejarah">
             <h2>Sejarah - Kjokkenmoddinger</h2>
             <div class="article-card">
-                <img src="assets/sejarah.jpg" alt="Kjokkenmoddinger">
+                <img src="assets/matapelajaran/kjokkenmodinger.jpg" alt="Kjokkenmoddinger">
                 <div>
                     <h3>Kjokkenmoddinger</h3>
                     <p>
@@ -283,7 +280,7 @@
         <section class="page" id="matematika">
             <h2>Matematika - Microsoft Excel</h2>
             <div class="article-card">
-                <img src="assets/matematika.jpg" alt="Microsoft Excel">
+                <img src="assets/matapelajaran/excel.jpg" alt="Microsoft Excel">
                 <div>
                     <h3>Pengolahan Data Menggunakan Excel</h3>
                     <p>
@@ -304,7 +301,7 @@
         <section class="page" id="pp">
             <h2>PP - Hukum & Regulasi</h2>
             <div class="article-card">
-                <img src="assets/pp.jpg" alt="Hukum dan Regulasi">
+                <img src="assets/matapelajaran/regulasi.jpg" alt="Hukum dan Regulasi">
                 <div>
                     <h3>Hukum dan Regulasi tentang Sampah</h3>
                     <p>
@@ -327,26 +324,23 @@
             <p class="subtitle">Daftar anggota Kelompok 7.</p>
 
             <div class="member-grid">
+
                 <div class="member-card">
-                    <img src="assets/profil.jpg" alt="Foto anggota">
-                    <h3>Michell</h3>
+                    <h3>Lahfah Nadindra Mahardika</h3>
                     <p>Anggota Kelompok</p>
                 </div>
 
                 <div class="member-card">
-                    <h3>Nama Anggota 2</h3>
-                    <p>Anggota Kelompok</p>
+                    <img src="assets/profil/michell.jpeg" alt="Foto anggota">
+                    <h3>Michell Rezky Febriansyah</h3>
+                    <p>12611721</p>
                 </div>
 
                 <div class="member-card">
-                    <h3>Nama Anggota 3</h3>
+                    <h3>Muhammad Dzikri Hilmawan</h3>
                     <p>Anggota Kelompok</p>
                 </div>
-
-                <div class="member-card">
-                    <h3>Nama Anggota 4</h3>
-                    <p>Anggota Kelompok</p>
-                </div>
+                
             </div>
         </section>
 
@@ -356,32 +350,11 @@
             <div class="content-card">
                 <h3>Kontak Kelompok 7</h3>
                 <p>
-                    Halaman ini dapat digunakan untuk menampilkan informasi
-                    kontak atau media komunikasi kelompok.
+                    lahfahnadindramahardika@smkwikrama.sch.id
+                    michellrezkyfebriansyah@smkwikrama.sch.id
                 </p>
             </div>
         </section>
-
-        <!-- PROFIL PEMBUAT -->
-        <section class="page" id="profil">
-            <h2>Profil Pembuat</h2>
-            <div class="profile-card">
-                <img src="assets/profil.jpg" alt="Foto pembuat">
-                <div>
-                    <h3>Michell</h3>
-                    <p>Pengembang Website Kelompok 7</p>
-                    <p>
-                        Website ini dibuat sebagai bagian dari dokumentasi
-                        dan hasil kegiatan pembelajaran kelompok.
-                    </p>
-                    <button class="purple-button" onclick="showPage('dashboard')">
-                        Kembali ke Dashboard
-                    </button>
-                </div>
-            </div>
-        </section>
-
-    </main>
 
     <script src="script/script.js"></script>
 </body>
